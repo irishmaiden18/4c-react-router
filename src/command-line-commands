@@ -28,3 +28,6 @@ run project:
 
 start components:
     rafce + enter shortcut to creating components
+
+install react router:
+    npm i react-router
