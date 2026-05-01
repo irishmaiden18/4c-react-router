@@ -62,7 +62,7 @@ function App() {
         {/* Dynamic Route - utilizes dynamic parameters that we can set up :paramName */}
         <Route path="/games/:id" element={<GameDetails games={games}/>} />
         {/* use * for your catch all route */}
-        <Route path="*" element={<h1>404NotFound</h1>}/>
+        <Route path="*" element={<h1>404 Not Found</h1>}/>
       </Routes>
 
     </>
@@ -70,5 +70,3 @@ function App() {
 }
 
 export default App
-
-//355

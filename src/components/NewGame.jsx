@@ -40,7 +40,7 @@ const NewGame = ({addGame}) => {
 
         // create a new game and populate it with the data from formData we get from the form.
         const newGame = {
-            // use the data as a unique ID
+            // use the date as a unique ID
             id: Date.now(),
             title: formData.title,
             genre: formData.genre,
